@@ -1,0 +1,37 @@
+name: swiftdrop_app
+description: SwiftDrop hyper-local delivery mobile app (demo mode + API-ready architecture).
+publish_to: none
+version: 0.2.0+2
+environment:
+  sdk: ">=3.4.0 <5.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  dio: ^5.4.3
+  go_router: ^14.0.0
+  image_picker: ^1.2.4
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  cloud_firestore: ^7.1.0
+  google_sign_in: ^7.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+dependency_overrides:
+  # Replace objective_c with a stub to avoid native asset hook compilation
+  # failures on Windows when the Flutter SDK path contains spaces.
+  # The real objective_c package is only needed for iOS/macOS FFI interop;
+  # on Android it is unused. shared_preferences_foundation pulls it in
+  # transitively, which breaks the Android build.
+  objective_c:
+    path: obj_c_stub
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/stores/
+    - assets/branding/swiftdrop_mark.png

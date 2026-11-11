@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "745333467048",
+    "project_id": "swift-a3016",
+    "storage_bucket": "swift-a3016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745333467048:android:80a972264ea53b2cf81f9d",
+        "android_client_info": {
+          "package_name": "com.example.swiftdrop_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745333467048-2d9k62u5aj6thqlkkeo0otsmfa8590pq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.swiftdrop_app",
+            "certificate_hash": "b69b1f4e7b3ee3235ce1d3b7f97d004f12187699"
+          }
+        },
+        {
+          "client_id": "745333467048-djimaj4mkuticvpndgkunvsisurdsr4u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDttkX6arvdU_DbgSZWoGF7aOq1YnW8a38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745333467048-djimaj4mkuticvpndgkunvsisurdsr4u.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "745333467048-ftnm07rj2h8a0et8gouivbdva7c6trb8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.swiftdropApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

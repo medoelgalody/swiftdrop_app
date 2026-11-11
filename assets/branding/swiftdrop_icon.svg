@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="920" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4652B"/>
+      <stop offset="0.52" stop-color="#CE4511"/>
+      <stop offset="1" stop-color="#9A2B06"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(300 230) scale(640)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pin" x1="512" y1="170" x2="512" y2="970" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF1E6"/>
+    </linearGradient>
+    <mask id="pinMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#000000"/>
+      <path d="M512 170c-191 0-346 148-346 330 0 247 346 470 346 470s346-223 346-470c0-182-155-330-346-330Z" fill="#FFFFFF"/>
+      <path d="M560 300 392 568h101l-29 166 199-291H548l12-143Z" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" opacity="0.16">
+    <path d="M142 362h150" stroke-width="28"/>
+    <path d="M112 466h104" stroke-width="18"/>
+    <path d="M726 724h150" stroke-width="28"/>
+    <path d="M802 828h104" stroke-width="18"/>
+  </g>
+
+  <ellipse cx="512" cy="948" rx="248" ry="34" fill="#5A1600" opacity="0.28"/>
+  <g mask="url(#pinMask)">
+    <path d="M512 170c-191 0-346 148-346 330 0 247 346 470 346 470s346-223 346-470c0-182-155-330-346-330Z" fill="url(#pin)"/>
+  </g>
+</svg>

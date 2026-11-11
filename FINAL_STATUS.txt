@@ -1,0 +1,47 @@
+SwiftDrop Application - Current Build Status
+============================================
+
+EMULATOR VERIFIED (emulator-5554, Android 17 / API 37)
+-----------------------------------------------------
+- Debug APK builds with:
+    flutter build apk --debug --dart-define-from-file=env/dev.json
+- APK installs and launches on the emulator.
+- Firebase initializes and the Firestore catalog loads (stores/products).
+- SwiftDrop launcher icon is visible on the Android home screen.
+- Onboarding -> login -> Continue as guest -> Firestore-backed home works.
+- Continue with Gmail opens the native Google account flow. Completing sign-in
+  needs a Google account added to the emulator.
+- Checkout bypass verified: placing an order does NOT call the orders/payment
+  API. The app creates order SD-1001 locally and navigates straight to the
+  tracking screen with the courier and progress timeline.
+
+IMPLEMENTED
+-----------
+- Riverpod state management and go_router navigation.
+- Firebase Authentication (email/password + Google/Gmail provider).
+- Firestore catalog (categories, stores, products).
+- Local in-memory checkout/order store for Firebase mode.
+- Simulated tracking (status timeline, courier, map route, ETA).
+- Demo mode (USE_MOCK=true) with seeded data and confirmation screen.
+- Custom adaptive + legacy Android launcher icon.
+- 51 passing Flutter tests; flutter analyze reports no errors (lint hints only).
+
+IMPORTANT LIMITATIONS
+---------------------
+- Firebase-mode orders are in memory for the app session only; they are lost on
+  restart until an orders API or Firestore persistence is added.
+- Real order/payment APIs intentionally remain unintegrated. Card/Wallet are
+  demo labels; nothing is charged.
+- Tracking is simulated locally (no SignalR / real courier data).
+- Gmail account authentication requires a Google account on the device.
+
+KEY FILES
+---------
+- lib/features/orders/data/local_order_store.dart
+- lib/features/orders/data/local_order_repository.dart
+- lib/features/tracking/data/simulated_tracking_repository.dart
+- lib/features/checkout/presentation/checkout_screen.dart
+- lib/app/providers.dart
+- lib/features/auth/data/google_sign_in_service.dart
+- assets/branding/ (icon sources)
+- android/app/src/main/res/mipmap-*/ (generated launcher icons)

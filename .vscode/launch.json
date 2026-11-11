@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SwiftDrop (Demo mode, no backend)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define=USE_MOCK=true"]
+    },
+    {
+      "name": "SwiftDrop (Real API)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define-from-file=env/dev.json"]
+    }
+  ]
+}
